@@ -3,6 +3,10 @@
 <img src="docs/logo.png" height="200"/>
 </div>
 
+<div align="center">
+<img src="docs/fitten.png" height="200"/>
+</div>
+
 ## Introduction
 JNeRF is an NeRF benchmark based on [Jittor](https://github.com/Jittor/jittor). JNeRF supports Instant-NGP capable of training NeRF in 5 seconds and achieves similar performance and speed to the paper.
 
